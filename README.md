@@ -1,5 +1,7 @@
 # keyboard-blindbox
 
+> 中文说明：[README.zh-CN.md](README.zh-CN.md)
+
 Drops one quote into the terminal every N times you press Enter.
 
 Each line is a mood emoji, the quote, and its source, printed above the prompt without stealing the keystroke.
