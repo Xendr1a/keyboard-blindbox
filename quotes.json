@@ -1,0 +1,722 @@
+[
+  {
+    "zh": "键盘敲得再响，bug 也不会自己消失。",
+    "en": "No matter how loud the keyboard, bugs won't vanish on their own.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "今天的我，比昨天的我多敲了一行。",
+    "en": "Today's me typed one more line than yesterday's.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "代码不会骗人，但会骗过没写测试的你。",
+    "en": "Code doesn't lie, but it fools those who skip tests.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "每一个 segfault 都是宇宙在提醒你：睡吧。",
+    "en": "Every segfault is the universe saying: go to sleep.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "git push 之前先 git pull，就像出门前先照镜子。",
+    "en": "Pull before push, like checking the mirror before leaving.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "注释写给未来的自己，而未来的自己从不读注释。",
+    "en": "Comments are for future you; future you never reads them.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "重构不是为了优雅，是为了下一次不骂自己。",
+    "en": "Refactor isn't for elegance; it's so you don't curse yourself next time.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "一个能跑的 demo，胜过十个完美的 ppt。",
+    "en": "A working demo beats ten perfect slides.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "debug 是与过去的自己对质。",
+    "en": "Debugging is confronting your past self.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "把问题写清楚，答案就写了一半。",
+    "en": "Write the problem clearly, and you've written half the answer.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "程序员的浪漫：在凌晨三点写出第一行能跑的代码。",
+    "en": "A programmer's romance: first runnable line at 3 a.m.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "别在 main 上直接改，就像别在地毯上直接画。",
+    "en": "Don't edit on main, like don't draw on the carpet.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "最好的文档，是能让人少问一句的代码。",
+    "en": "The best docs are code that makes people ask one less question.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "你不是在写代码，你是在和未来的 bug 谈判。",
+    "en": "You're not writing code; you're negotiating with future bugs.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "先让它 work，再让它 right，最后让它 fast。",
+    "en": "Make it work, then right, then fast.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "一行能删的代码，比一行能写的代码更珍贵。",
+    "en": "A line you can delete is more precious than a line you can write.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "错误信息是朋友，不是敌人。",
+    "en": "Error messages are friends, not enemies.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "当你怀疑人生时，先 `git stash`，再 `git stash pop`。",
+    "en": "When doubting life, stash then pop.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "最危险的代码，是「先这样，以后再改」。",
+    "en": "The most dangerous code is \"just for now, fix later.\"",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "你敲的每一个字符，都是给机器的一封信。",
+    "en": "Every keystroke is a letter to the machine.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "过早优化是万恶之源。",
+    "en": "Premature optimization is the root of all evil.",
+    "src": "Donald Knuth, Structured Programming with go to Statements, 1974",
+    "mood": "neutral"
+  },
+  {
+    "zh": "先让它能跑，再让它正确，最后让它快。",
+    "en": "Make it work, make it right, make it fast.",
+    "src": "Kent Beck, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "空谈无用，放码过来。",
+    "en": "Talk is cheap. Show me the code.",
+    "src": "Linus Torvalds, linux-kernel mailing list, 2000",
+    "mood": "neutral"
+  },
+  {
+    "zh": "调试的难度是写代码的两倍。",
+    "en": "Debugging is twice as hard as writing the code.",
+    "src": "Brian Kernighan, The Elements of Programming Style",
+    "mood": "neutral"
+  },
+  {
+    "zh": "向已经延期的软件项目加人，只会让它更晚。",
+    "en": "Adding manpower to a late software project makes it later.",
+    "src": "Fred Brooks, The Mythical Man-Month",
+    "mood": "neutral"
+  },
+  {
+    "zh": "任何傻瓜都能写出机器看得懂的代码；好程序员写的是人能看懂的代码。",
+    "en": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "src": "Martin Fowler, Refactoring",
+    "mood": "up"
+  },
+  {
+    "zh": "简单是可靠的前提。",
+    "en": "Simplicity is prerequisite for reliability.",
+    "src": "Edsger Dijkstra, EWD 340",
+    "mood": "up"
+  },
+  {
+    "zh": "少即是多，而且是指数级的。",
+    "en": "Less is exponentially more.",
+    "src": "Rob Pike, Go Proverbs",
+    "mood": "up"
+  },
+  {
+    "zh": "预测未来最好的方式，就是创造它。",
+    "en": "The best way to predict the future is to invent it.",
+    "src": "Alan Kay, 1971",
+    "mood": "up"
+  },
+  {
+    "zh": "请求原谅，比请求许可容易。",
+    "en": "It's easier to ask forgiveness than permission.",
+    "src": "Grace Hopper, attributed",
+    "mood": "neutral"
+  },
+  {
+    "zh": "语言只有两种：被人骂的，和没人用的。",
+    "en": "There are only two kinds of languages: the ones people complain about and the ones nobody uses.",
+    "src": "Bjarne Stroustrup, HOPL-II",
+    "mood": "neutral"
+  },
+  {
+    "zh": "用十年教自己编程。",
+    "en": "Teach yourself programming in ten years.",
+    "src": "Peter Norvig, norvig.com/21-days.html",
+    "mood": "neutral"
+  },
+  {
+    "zh": "专注，就是决定哪些事你不做。",
+    "en": "Focus is a matter of deciding what things you're not going to do.",
+    "src": "John Carmack, attributed",
+    "mood": "neutral"
+  },
+  {
+    "zh": "代码被读的次数，远多于被写的次数。",
+    "en": "Code is read more often than it is written.",
+    "src": "Steve McConnell, Code Complete",
+    "mood": "up"
+  },
+  {
+    "zh": "自由软件关乎自由，无关价格。",
+    "en": "Free software is a matter of liberty, not price.",
+    "src": "Richard Stallman, GNU",
+    "mood": "neutral"
+  },
+  {
+    "zh": "可读性很重要。",
+    "en": "Readability counts.",
+    "src": "Guido van Rossum, Zen of Python",
+    "mood": "up"
+  },
+  {
+    "zh": "简单胜于复杂。",
+    "en": "Simple is better than complex.",
+    "src": "Tim Peters, Zen of Python",
+    "mood": "up"
+  },
+  {
+    "zh": "不要通过共享内存来通信，而要通过通信来共享内存。",
+    "en": "Don't communicate by sharing memory; share memory by communicating.",
+    "src": "Rob Pike, Go Proverbs",
+    "mood": "neutral"
+  },
+  {
+    "zh": "面向对象语言的问题在于，它们背着一整套隐式环境。",
+    "en": "The problem with object-oriented languages is they've got all this implicit environment.",
+    "src": "Joe Armstrong, attributed",
+    "mood": "neutral"
+  },
+  {
+    "zh": "当心上面代码里的 bug：我只证明了它正确，没运行过。",
+    "en": "Beware of bugs in the above code; I have only proved it correct, not tried it.",
+    "src": "Donald Knuth, 1977",
+    "mood": "neutral"
+  },
+  {
+    "zh": "千里之行，始于足下。",
+    "en": "A journey of a thousand miles begins with a single step.",
+    "src": "Laozi, Tao Te Ching",
+    "mood": "up"
+  },
+  {
+    "zh": "走得慢没关系，只要不停下。",
+    "en": "It does not matter how slowly you go as long as you do not stop.",
+    "src": "Confucius, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "运气，是准备遇上机会时的样子。",
+    "en": "Luck is what happens when preparation meets opportunity.",
+    "src": "Seneca, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "阻碍行动的东西推动了行动；挡在路上的，就是路。",
+    "en": "The impediment to action advances action. What stands in the way becomes the way.",
+    "src": "Marcus Aurelius, Meditations",
+    "mood": "up"
+  },
+  {
+    "zh": "重要的不是发生了什么，而是你如何回应。",
+    "en": "It's not what happens to you, but how you react to it that matters.",
+    "src": "Epictetus, Enchiridion",
+    "mood": "up"
+  },
+  {
+    "zh": "我们重复做的事造就了我们；卓越不是行为，而是习惯。",
+    "en": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "src": "Aristotle, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "我唯一知道的是，我一无所知。",
+    "en": "I know that I know nothing.",
+    "src": "Plato, Apology",
+    "mood": "neutral"
+  },
+  {
+    "zh": "混乱之中，亦有机遇。",
+    "en": "In the midst of chaos, there is also opportunity.",
+    "src": "Sun Tzu, Art of War",
+    "mood": "up"
+  },
+  {
+    "zh": "昨天我聪明，想改变世界；今天我明智，先改变自己。",
+    "en": "Yesterday I was clever, so I wanted to change the world. Today I am wise, so I am changing myself.",
+    "src": "Rumi, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "做你自己，因为别人都有人做了。",
+    "en": "Be yourself; everyone else is already taken.",
+    "src": "Oscar Wilde, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "领先的秘诀，在于开始。",
+    "en": "The secret of getting ahead is getting started.",
+    "src": "Mark Twain, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "成功不是终点，失败也不是末日。",
+    "en": "Success is not final, failure is not fatal.",
+    "src": "Winston Churchill, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "想象力比知识更重要。",
+    "en": "Imagination is more important than knowledge.",
+    "src": "Albert Einstein, 1929",
+    "mood": "up"
+  },
+  {
+    "zh": "求知若饥，虚心若愚。",
+    "en": "Stay hungry, stay foolish.",
+    "src": "Steve Jobs, Stanford commencement, 2005",
+    "mood": "up"
+  },
+  {
+    "zh": "像水一样吧，朋友。",
+    "en": "Be water, my friend.",
+    "src": "Bruce Lee, attributed",
+    "mood": "up"
+  },
+  {
+    "zh": "今日之胜，是胜过昨日之我。",
+    "en": "Today is victory over yourself of yesterday.",
+    "src": "Miyamoto Musashi, Book of Five Rings",
+    "mood": "up"
+  },
+  {
+    "zh": "不要后悔你做过的事。",
+    "en": "Do not regret what you have done.",
+    "src": "Miyamoto Musashi, Book of Five Rings",
+    "mood": "neutral"
+  },
+  {
+    "zh": "看轻自己，看重世界。",
+    "en": "Think lightly of yourself and deeply of the world.",
+    "src": "Miyamoto Musashi, Book of Five Rings",
+    "mood": "neutral"
+  },
+  {
+    "zh": "身外之物，不能让你变得更好。",
+    "en": "There is nothing outside of yourself that can enable you to get better.",
+    "src": "Miyamoto Musashi, Book of Five Rings",
+    "mood": "neutral"
+  },
+  {
+    "zh": "超越爱恨，为众人而活。",
+    "en": "Get beyond love and grief: exist for the good of Man.",
+    "src": "Miyamoto Musashi, Book of Five Rings",
+    "mood": "neutral"
+  },
+  {
+    "zh": "我的代码能跑，别问我为什么。",
+    "en": "It runs, don't ask why.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "99% 的 bug 都在 1% 的代码里。",
+    "en": "99% of bugs live in 1% of the code.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "TODO: 把这个 TODO 删掉。",
+    "en": "TODO: delete this TODO.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "works on my machine，最诚实的证词。",
+    "en": "\"Works on my machine\" — the most honest testimony.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "先写测试的人，值得一个拥抱。",
+    "en": "Those who write tests first deserve a hug.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "不要在周五部署，除非你想过一个刺激的周末。",
+    "en": "Don't deploy on Friday unless you want an exciting weekend.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "代码审查：你写的，我挑刺，他合并。",
+    "en": "Code review: you write, I nitpick, he merges.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "最好的 variable name，是不用注释就能懂的。",
+    "en": "The best variable name needs no comment.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "如果一段代码你不敢删，它就不是你的。",
+    "en": "If you dare not delete a piece of code, it isn't yours.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "睡一觉，bug 说不定就自己好了——通常不会。",
+    "en": "Sleep on it; the bug might fix itself — usually not.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "先提交，再想 message。",
+    "en": "Commit first, think of the message later.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "README 是给未来的你写的遗书。",
+    "en": "README is a will for future you.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "能用 console.log 解决的，别用 debugger。",
+    "en": "If console.log solves it, skip the debugger.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "重构时最怕的不是 bug，是「这个谁写的」。",
+    "en": "When refactoring, the scariest thing isn't bugs, it's \"who wrote this\".",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "一个 PR 越大，review 越像考古。",
+    "en": "The bigger the PR, the more review feels like archaeology.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "别信「以后优化」，以后永远不来。",
+    "en": "Don't trust \"optimize later\"; later never comes.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "最稳定的架构，是没人敢动的架构。",
+    "en": "The most stable architecture is the one nobody dares to touch.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "文档过时的速度，永远快于代码。",
+    "en": "Docs go stale faster than code.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "能删一行，就别加一行。",
+    "en": "Delete a line rather than add one.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "你的代码不是你的孩子，是你的租客。",
+    "en": "Your code isn't your child; it's your tenant.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "发出去。",
+    "en": "Ship it.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "更少的代码，更多的价值。",
+    "en": "Less code, more value.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "完成，胜过完美。",
+    "en": "Done is better than perfect.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "先想，再敲。",
+    "en": "Think, then type.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "先读错误信息。",
+    "en": "Read the error.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "测试先行。",
+    "en": "Test first.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "小步提交。",
+    "en": "Small commits.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "不要魔法。",
+    "en": "No magic.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "把名字起好。",
+    "en": "Name things well.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "多删一点。",
+    "en": "Delete more.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "保持简单。",
+    "en": "Keep it simple.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "小步发布。",
+    "en": "Ship small.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "多问为什么。",
+    "en": "Ask why.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "先测量。",
+    "en": "Measure first.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "不要过早抽象。",
+    "en": "No premature abstraction.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "修根因。",
+    "en": "Fix root cause.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "不要静默失败。",
+    "en": "No silent failures.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "日志要够。",
+    "en": "Log enough.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "先读，再写。",
+    "en": "Read before write.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "让它比你看到时更好。",
+    "en": "Leave it better.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "你今天的代码，比昨天的你更接近正确。",
+    "en": "Today's code is closer to right than yesterday's you.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "今天只做一件小事，也很好。",
+    "en": "Doing one small thing today is enough.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "你不是在失败，你是在收集数据。",
+    "en": "You're not failing; you're collecting data.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "别和过去的自己比，和昨天的自己比。",
+    "en": "Don't compare with your past self; compare with yesterday's.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "重构是给未来的自己送礼物。",
+    "en": "Refactoring is a gift to future you.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "一个 bug 修好，就是一个教训赚到。",
+    "en": "Every bug fixed is a lesson earned.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "今天的你，值得被温柔对待。",
+    "en": "You deserve gentleness today.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "别怕 refactor，怕的是永远不动。",
+    "en": "Don't fear refactoring; fear never moving.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "你已经做得够好了。",
+    "en": "You've done well enough.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "错误信息在帮你，不是在骂你。",
+    "en": "The error message is helping you, not scolding you.",
+    "src": "原创·小明",
+    "mood": "up"
+  },
+  {
+    "zh": "你的注释写得比代码还难读。",
+    "en": "Your comments are harder to read than your code.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "又在 main 上直接改？勇敢。",
+    "en": "Editing on main again? Brave.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "这个 bug，是昨天的你埋的雷。",
+    "en": "This bug is a landmine yesterday's you planted.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "又一个 magic number，魔法真多。",
+    "en": "Another magic number; so much magic.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "又一个 console.log，debugger 哭了。",
+    "en": "Another console.log; the debugger is crying.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "这个变量名，建议改名叫 x。",
+    "en": "This variable name should just be called x.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "你写的 README，比代码还短。",
+    "en": "Your README is shorter than your code.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "这个 commit message，写得像遗书。",
+    "en": "This commit message reads like a will.",
+    "src": "原创·小明",
+    "mood": "down"
+  },
+  {
+    "zh": "这个函数，建议改名叫 doEverything。",
+    "en": "This function should be renamed doEverything.",
+    "src": "原创·小明",
+    "mood": "neutral"
+  },
+  {
+    "zh": "又一个全局变量，内存哭了。",
+    "en": "Another global variable; memory is crying.",
+    "src": "原创·小明",
+    "mood": "down"
+  }
+]
