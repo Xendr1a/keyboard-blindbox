@@ -34,9 +34,9 @@ export BLINDBOX_COLOR=1
 
 ## How it works
 
-A zle widget wraps Enter: it counts the keystroke and sets a flag, then calls the original accept-line last. The chosen line is printed from a `precmd` hook with `print`, so it lands after the command finishes and before the next prompt. The emoji comes from the quote's mood (up 🟢 / down 🔵 / neutral ⚪).
+A zle widget wraps Enter: it bumps the counter, sets a pending flag, and calls `zle .accept-line` last. The line itself is printed later, from a `precmd` hook (`add-zsh-hook -U precmd`), so it lands after the command finishes and before the next prompt — the ZLE buffer, cursor, completion and history are never touched. The emoji comes from the quote's mood (up 🟢 / down 🔵 / neutral ⚪).
 
-Everything runs on zsh builtins. No process is forked, the keystroke is not swallowed, and the cursor, completion and history are untouched.
+Everything runs on zsh builtins: no process is forked, and the keystroke is never swallowed.
 
 ## Uninstall
 
