@@ -48,8 +48,10 @@ print {p..r}
 EOF
 $DRIVE --home "$H" --prompt 'BBOX> ' --script "$TMP/rate.txt" --out "$TMP/rate.out" --env BLINDBOX_RATE=3
 $CHECK expect "$TMP/rate.out" 2
+$CHECK emoji "$TMP/rate.out"
+$CHECK color "$TMP/rate.out" off
 $CHECK tokens "$TMP/rate.out" 'a b c' 'd e f' 'g h i' 'j k l' 'm n o' 'p q r'
-ok "6 Enters -> 2 quotes, and all 6 commands executed"
+ok "6 Enters -> 2 quotes with a mood emoji, no ANSI, all 6 commands executed"
 
 step "zsh -i: 'blindbox --off' silences it"
 cat > "$TMP/off.txt" <<'EOF'
@@ -63,7 +65,7 @@ $CHECK expect "$TMP/off.out" 0
 $CHECK tokens "$TMP/off.out" 'keyboard-blindbox: off' 'a b c' 'd e f' 'g h i'
 ok "--off produced no quotes while commands still ran"
 
-step "zsh -i: BLINDBOX_MOOD=down -> every quote is blue and from the down pool"
+step "zsh -i: BLINDBOX_MOOD=down -> every quote is 🔵 and from the down pool"
 cat > "$TMP/mood.txt" <<'EOF'
 print {a..c}
 print {d..f}
@@ -72,7 +74,44 @@ EOF
 $DRIVE --home "$H" --prompt 'BBOX> ' --script "$TMP/mood.txt" --out "$TMP/mood.out" --env BLINDBOX_RATE=1 --env BLINDBOX_MOOD=down
 $CHECK expect "$TMP/mood.out" 3
 $CHECK mood "$TMP/mood.out" "$ROOT/quotes.json" down
-ok "mood filter + colour verified against quotes.json"
+$CHECK color "$TMP/mood.out" off
+ok "down pool + 🔵 emoji verified against quotes.json; no ANSI by default"
+
+step "zsh -i: BLINDBOX_MOOD=neutral -> ⚪ emoji"
+cat > "$TMP/neutral.txt" <<'EOF'
+print {a..c}
+print {d..f}
+print {g..i}
+EOF
+$DRIVE --home "$H" --prompt 'BBOX> ' --script "$TMP/neutral.txt" --out "$TMP/neutral.out" --env BLINDBOX_RATE=1 --env BLINDBOX_MOOD=neutral
+$CHECK expect "$TMP/neutral.out" 3
+$CHECK mood "$TMP/neutral.out" "$ROOT/quotes.json" neutral
+$CHECK color "$TMP/neutral.out" off
+ok "neutral pool + ⚪ emoji verified"
+
+step "zsh -i: 'blindbox --color' adds ANSI, emoji unchanged"
+cat > "$TMP/color.txt" <<'EOF'
+blindbox --color --mood up --rate 1
+print {a..c}
+print {d..f}
+print {g..i}
+EOF
+$DRIVE --home "$H" --prompt 'BBOX> ' --script "$TMP/color.txt" --out "$TMP/color.out"
+$CHECK expect "$TMP/color.out" 3
+$CHECK mood "$TMP/color.out" "$ROOT/quotes.json" up
+$CHECK color "$TMP/color.out" on
+ok "--color paints the line, 🟢 emoji and pool unchanged"
+
+step "zsh -i: LC_ALL=C still prints emoji bytes without errors"
+cat > "$TMP/lc.txt" <<'EOF'
+print {a..c}
+print {d..f}
+EOF
+$DRIVE --home "$H" --prompt 'BBOX> ' --script "$TMP/lc.txt" --out "$TMP/lc.out" --env BLINDBOX_RATE=1 --env BLINDBOX_MOOD=down --env LC_ALL=C --env LANG=C
+$CHECK expect "$TMP/lc.out" 2
+$CHECK mood "$TMP/lc.out" "$ROOT/quotes.json" down
+$CHECK color "$TMP/lc.out" off
+ok "C locale: emoji is plain UTF-8, no errors"
 
 step "zsh -i: 'blindbox --rate 2' applies mid-session"
 cat > "$TMP/rate2.txt" <<'EOF'
@@ -142,6 +181,7 @@ EOF
 $DRIVE --home "$H" --prompt 'BBOX> ' --script "$TMP/up.txt" --out "$TMP/again.out"
 $CHECK expect "$TMP/again.out" 3
 $CHECK mood "$TMP/again.out" "$ROOT/quotes.json" up
+$CHECK color "$TMP/again.out" off
 install_i --uninstall > /dev/null
 cmp "$TMP/zshrc.before" "$H/.zshrc" || fail ".zshrc differs after second cycle"
 ok "second cycle works and still restores byte-identically"
