@@ -50,5 +50,5 @@ Removes the managed block and the generated files.
 
 ## Known limits
 
-- Settings apply per shell and are not written to a config file; a new terminal starts from the defaults.
+- Settings apply per shell and are not written to a config file; a new terminal starts from the defaults. To make them stick, export `BLINDBOX_RATE` / `BLINDBOX_MOOD` / `BLINDBOX_COLOR` before the managed block.
 - zsh only. bash and fish get nothing.
